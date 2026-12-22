@@ -5,5 +5,6 @@
 echo "Starting GcfScript processing..."
 
 ./RunSkript_Workspace_B.sh
+./RunSkript_Workspace_Servo_B.sh
 
 echo "Processing finished."
